@@ -1,0 +1,287 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+:root{
+    --primary-color: #c3ddff;
+    --dark-color: #000;
+}
+body{
+     font-family: "Poppins", sans-serif;
+}
+
+img{
+    max-width: 100%;
+}
+
+a{
+    text-decoration: none;
+}
+
+li{
+    list-style: none;
+}
+.flex{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+
+.justify-center{
+    justify-content: center;
+}
+
+.align-center{
+    align-items: center;
+}
+.page-width{
+    max-width: 1200px;
+    margin: 0 auto;
+}
+header{
+    background-color: var(--dark-color);
+    padding: 20px 0;
+}
+
+
+header .logo img{
+    max-width: 100px;
+}
+
+
+header nav{}
+header nav ul{
+    display: flex;
+    gap: 10px;
+}
+header nav ul li{}
+header nav ul li a {
+    color: #fff;
+    padding: 10px 25px;
+    transition: 0.4s;
+}
+
+header nav ul li a:hover {
+    background-color: #ffc3c3;
+    border-radius: 30px;
+    color: #000;
+}
+
+header .cart{}
+header .cart ul{
+    display: flex;
+    gap: 15px;
+}
+header .cart ul li{}
+header .cart ul li a{
+    color: #fff;
+}
+
+/* product section design start */
+.productSection{
+    padding: 50px 0;
+}
+.productSection .flex{}
+.productSection .col-1-2{
+    flex-basis: 50%;
+    max-width: 50%;
+    padding: 30px;
+}
+.productGallery{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+
+}
+
+.productGallery div{
+    max-width: calc( 50% - 10px);
+    overflow: hidden;
+}
+.productGallery div.featureImage{
+    max-width: 100%;
+}
+.productGallery div img{
+    display: block;
+    transition: 0.5s;
+}
+
+.productGallery div img:hover{
+    transform: scale(1.1);
+}
+
+.productDetails{}
+.breadcumb{
+    margin-bottom: 20px;
+}
+.breadcumb ul{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2px 10px;
+}
+
+.breadcumb ul li{}
+.breadcumb ul li a,
+.breadcumb ul li span{
+    color: #000;
+    font-size: 14px;
+    font-weight: 200;
+}
+.breadcumb ul li span{
+    font-weight: 400;
+}
+
+.productTitle{
+    font-size: 48px;
+    line-height: 62px;
+    color: #151414;
+    font-weight: 500;
+    margin-bottom: 30px;
+}
+
+.review{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.review{
+    font-size: 17px;
+    font-weight: 400;
+    line-height: 24px;
+    color: #334641;
+    margin-bottom: 20px;
+}
+
+.price{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+.price .currentPrice{
+    font-size: 28px;
+    font-weight: 36px;
+    color: #151414;
+    font-weight: 500;
+}
+
+.price del{
+     font-size: 25px;
+    font-weight: 36px;
+    font-weight: 500;
+    color: #565e5b;
+}
+
+.space{
+    margin-bottom: 20px;
+}
+.space ul{
+
+}
+.space ul li{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #334641;
+}
+.varient{}
+.varient span{
+    font-size: 15px;
+    font-weight: 400;
+    line-height: 24px;
+    color: #151414;
+    margin-bottom: 10px;
+    display: block;
+}
+.swatches{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+.swatches li{
+    max-width: 20%;
+}
+.swatches li button{
+    border: 0;
+    border-radius: 15px;
+    overflow: hidden;
+    cursor: pointer;
+}
+.swatches li img{
+    width: 100%;
+    border-radius: 15px;
+    transition: 0.4s;
+    display: block;
+}
+
+.swatches li button:hover img{
+    transform: scale(1.1);
+    
+}
+
+.size{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+.size li{
+
+}
+.size li button{
+    border: 1px solid #334641;
+    padding: 7px 50px;
+    border-radius: 8px;
+    font-size: 14px;
+    color: #151414;
+    background-color: transparent;
+    cursor: pointer;
+}
+.size li button:hover{
+    background-color: #3346410c;
+}
+
+.quantity{
+    display: flex;
+    flex-wrap: wrap;
+    margin-bottom: 20px;
+    
+}
+.quantity div{
+    border: 1px solid #151414;
+    border-radius: 30px;
+    overflow: hidden;
+    padding: 5px 0;
+}
+.quantity button{
+    border-width: 0;
+    padding: 0px 10px;
+    background-color: #fff;
+}
+.quantity input{
+    border-width: 0;
+    text-align: center;
+    background-color: #fff;
+}
+
+.addtocart{
+    width: 95%;
+    padding: 10px 0;
+    border: none;
+    border-radius: 30px;
+    background-color: #8B9B7F;
+    color: #fff;
+    text-transform: uppercase;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    cursor: pointer;
+}
+
+.addtocart:hover{
+    background-color: #151414;
+}
